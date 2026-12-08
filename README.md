@@ -6,3 +6,7 @@ CREDITS:
 PowerBlast X (https://www.powerblastx.com) for creating the UHD Whisky Lake - Comet Lake Driver for Windows Vista, as well as the Vista_NVMe_beta1 driver.
 
 Windows Vista on Discord for creating the Intel WiFi driver backport for Windows Vista.
+
+*DISCLAIMER*
+While I try to find the best and most compatible drivers for this project, some of these might not work on your configuration.
+I am not responsible if you end up bricking your installation of Windows Vista. Thank you.
